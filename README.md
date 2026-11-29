@@ -100,4 +100,4 @@ Data under CC BY 4.0. Cite as "Hailtrades (https://hailtrades.com)". Provider da
 support@hailtrades.com
 
 ## Operator
-Buzz Research Inc. · founder Malcolm Wylie · https://hailtrades.com
+Buzz Research Inc. · founder Malcolm Wyllie · https://hailtrades.com
